@@ -1,0 +1,6 @@
+
+> major@0.0.0 build
+> tsc -b && vite build
+
+src/components/quiz/QuizResults.tsx(3,62): error TS6133: 'Share2' is declared but its value is never read.
+src/components/ui/MarkdownText.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
