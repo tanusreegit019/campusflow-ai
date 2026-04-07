@@ -6,7 +6,7 @@ const {
     getSessionById,
     updateSession,
     deleteSession
-} = require('../controllers/timeTableController');
+} = require('../controllers/timetableController');
 const { authenticate } = require('../middlewares/authMiddleware');
 
 router.use(authenticate); // Protect all timetable routes
